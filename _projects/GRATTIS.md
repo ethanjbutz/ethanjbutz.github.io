@@ -22,7 +22,7 @@ Surface gravimetry only provides local measurements that miss global-scale effec
 
 <div class="row">
   <div class="col-sm-6 mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/GRATTIS/GeoidTopology(1).png" title="Geoid, ellipsoid, and topography" caption="Relationship between surface topography ($$h_t$$, $$H$$), the reference ellipsoid ($$U = U_0$$), and the geoid ($$W = W_0$$, height $$N$$). Image credit: Barthelmes." class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid loading="eager" path="assets/img/GRATTIS/GeoidTopology(1).png" title="Geoid, ellipsoid, and topography" caption="Relationship between surface topography ($h_t$, $H$), the reference ellipsoid ($U = U_0$), and the geoid ($W = W_0$, height $N$). Image credit: Barthelmes." class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
   <div class="col-sm-6 mt-3 mt-md-0">
     {% include figure.liquid loading="eager" path="assets/img/GRATTIS/Geoid_Models(1).png" title="Geoid model resolution progression" caption="Progression of Earth geoid resolution relative to WGS-84: SE1 (15 degrees, left), EGM96S (70 degrees, middle), and EIGEN-6C4 (2,160 degrees, right). Image credit: Mikhailov et al." class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -52,7 +52,7 @@ While inertial pointing keeps the spacecraft angular rate $$\boldsymbol{\omega}_
     {% include figure.liquid path="assets/img/GRATTIS/CMMT.png" title="CMMT ground testbed CAD" caption="CAD model of the Charge Management and Metrology Testbed (CMMT), which uses a 200 nm-resolution vacuum hexapod to move the electrode housing around a stationary surrogate test mass." class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
   <div class="col-sm-6 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/GRATTIS/TM_Kinematics1.png" title="Dual S-GRS kinematics diagram" caption="Kinematics of the dual S-GRS arrangement relative to the spacecraft CoM frame ($$S$$) and test mass frames ($$T_1$$, $$T_2$$), showing why uncertainty in $$\mathbf{r}$$ drives Euler noise." class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/GRATTIS/TM_Kinematics1.png" title="Dual S-GRS kinematics diagram" caption="Kinematics of the dual S-GRS arrangement relative to the spacecraft CoM frame ($S$) and test mass frames ($T_1$, $T_2$), showing why uncertainty in $\mathbf{r}$ drives Euler noise." class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 
@@ -75,7 +75,7 @@ Across the finished batch, eight TM blanks met specification. Prior to and follo
     {% include figure.liquid path="assets/img/GRATTIS/TM_Caliper.png" title="9-point micrometer test mass metrology" caption="9-point face-to-face micrometer deviations (in $$\mu\text{m}$$ from 30 mm) showing the precision jump from face-milled blanks (B) to fly-cut blanks (E, F, H)." class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
   <div class="col-sm-7 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/GRATTIS/TMG_Right.png" title="Zygo 3D optical surface profile" caption="Zygo NewView 9000 3D optical surface profile of TM G's right face, verifying sub-micrometer roughness ($$S_a < 1\text{ }\mu\text{m}$$) and ~4 $$\mu\text{m}$$ peak-to-valley flatness." class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/GRATTIS/TMG_Right.png" title="Zygo 3D optical surface profile" caption="Zygo NewView 9000 3D optical surface profile of TM G's right face, verifying sub-micrometer roughness ($S_a < 1\text{ }\mu\text{m}$) and ~4 $\mu\text{m}$ peak-to-valley flatness." class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 
