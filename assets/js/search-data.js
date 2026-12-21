@@ -428,12 +428,12 @@ ninja.data = [{
               window.location.href = "/projects/LILAC/";
             },},{id: "projects-airplane-couch-universal-remote",
           title: 'Airplane Couch Universal Remote',
-          description: "Personal project to reporpose controllers embedded into the armrests of 90s aircraft seats to send IR signals for controlling multiple media consoles and TVs.",
+          description: "Personal project to repurpose DirecTV controllers embedded in the armrests of 90s American Airlines business class seats to send IR signals for controlling our Samsung TV and Bose sound system.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/RemoteProject/";
             },},{id: "projects-treadmill-tricycle",
           title: 'Treadmill Tricycle',
-          description: "A mechanical design project to create a tricycle powered by walking on a mounted treadmill-like surface to power movement.",
+          description: "An EML 3005 mechanical design project creating a human-powered walking tricycle driven by a mounted treadmill belt, with primary focus on SolidWorks CAD modeling, drivetrain packaging, and motion simulation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Tricycle_Treadmill/";
             },},{id: "teachings-design-and-manufacturing-lab",
