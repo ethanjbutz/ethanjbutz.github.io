@@ -423,7 +423,7 @@ ninja.data = [{
               window.location.href = "/projects/GRATTIS/";
             },},{id: "projects-lilac",
           title: 'LILAC',
-          description: "Lunar Imaging, Low Altitude CubeSat - A Senior capstone Cubesat project in alignment with requirements for a NASA cubesat request to launch from Artemis 2 to image three possible lunar landing sites for Artemis 3.",
+          description: "Lunar-Imaging, Low-Altitude CubeSat — An EAS 4700 senior capstone 12U CubeSat design aligned with NASA LEWIS mission requirements to image candidate Artemis III lunar landing sites.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/LILAC/";
             },},{id: "projects-airplane-couch-universal-remote",
